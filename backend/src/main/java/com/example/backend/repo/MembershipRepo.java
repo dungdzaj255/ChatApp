@@ -6,4 +6,5 @@ import org.springframework.stereotype.Repository;
 
 @Repository
 public interface MembershipRepo extends JpaRepository<RoomMembership, Long> {
+    boolean existsByUserIdAndRoomId(Long uid, Long rid);
 }
